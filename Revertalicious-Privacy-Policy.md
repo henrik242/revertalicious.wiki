@@ -1,0 +1,1 @@
+Revertalicious does not collect, store or use any kind of end user data.
